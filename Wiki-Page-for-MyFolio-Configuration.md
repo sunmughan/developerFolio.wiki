@@ -3,7 +3,7 @@
 Generate a Github personal access token using these [instructions](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line). **`Make sure you don't select any scope just generate a simple token`**
 
 ## What is that token and why do I need it?
-Tokens are used to access the [Github API](https://docs.github.com/), and is used to get your contents from Github, about your profile and also your Pinned Repositories. See the sections [Github Profile](https://developerfolio.js.org/#contact) and [Open Source](https://developerfolio.js.org/#opensource) sections.
+Tokens are used to access the [Github API](https://docs.github.com/), and is used to get your contents from Github, about your profile and also your Pinned Repositories. See the sections [Github Profile](https://sunmughan.codeair.in/#contact) and [Open Source](https://sunmughan.codeair.in/#opensource) sections.
 
 ![Open Source Section](#)
 ![profile-section](#)
